@@ -1,0 +1,9 @@
+# keys: never in git
+.env
+.env.txt
+# local databases, spans and reports
+runs/*
+!runs/.keep
+__pycache__/
+*.pyc
+*.zip
